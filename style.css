@@ -2391,6 +2391,7 @@ body { background: var(--bg); }
     position: relative;
     width: 8px;
     height: 8px;
+    flex-shrink: 0;
     border-radius: 50%;
     background: var(--green);
     display: inline-block;
@@ -2399,9 +2400,10 @@ body { background: var(--bg); }
 .hero-status-pill .status-dot-pulse::after {
     content: '';
     position: absolute;
-    inset: -2px;
+    inset: 0;
     border-radius: 50%;
     background: rgba(35, 101, 69, 0.45);
+    transform-origin: center;
     animation: radarRing 2.6s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
     pointer-events: none;
 }
@@ -2412,10 +2414,10 @@ body { background: var(--bg); }
     0% { transform: scale(0.8); opacity: 0.85; }
     100% { transform: scale(3.2); opacity: 0; }
 }
-.home-title { max-width: 740px; margin: 25px 0 18px !important; font: 800 clamp(4rem, 6.5vw, 7rem)/.95 'Plus Jakarta Sans', 'Inter', Arial, sans-serif !important; letter-spacing: -.075em !important; }
+.home-title { max-width: 740px; margin: 18px 0 14px !important; font: 800 clamp(3.1rem, 5.4vw, 5.5rem)/.98 'Plus Jakarta Sans', 'Inter', Arial, sans-serif !important; letter-spacing: -.045em !important; }
 .home-title-name { display: block; }
-.home-title-role { display: block; margin-top: 12px; color: var(--accent); font: 700 clamp(2.35rem, 3.8vw, 4.15rem)/1.03 'Plus Jakarta Sans', 'Inter', Arial, sans-serif; letter-spacing: -.065em; }
-.home-intro .lead-text { max-width: 54ch; margin: 24px 0 25px !important; color: var(--text-muted); font-size: 1.03rem !important; line-height: 1.7 !important; }
+.home-title-role { display: block; margin-top: 10px; color: var(--accent); font: 700 clamp(1.55rem, 2.6vw, 2.4rem)/1.12 'Plus Jakarta Sans', 'Inter', Arial, sans-serif; letter-spacing: -.03em; }
+.home-intro .lead-text { max-width: 54ch; margin: 14px 0 16px !important; color: var(--text-muted); font-size: 1rem !important; line-height: 1.62 !important; }
 .home-project-aside { position: relative; z-index: 0; width: 100%; max-width: 510px; margin: 25px 4px 0 0; }
 .home-project-aside::before { display: none; }
 .home-project-aside > a { display: block; margin: 0 11px 11px 0; border: 0; background: #e0e7f1; box-shadow: 11px 11px 0 #e87345; }
@@ -2678,8 +2680,8 @@ html.motion-ready .home-intro.is-visible .home-title-role::after { animation: in
 html.motion-ready .home-project-aside.is-visible > a { animation: photo-lands 560ms var(--ease-out) 140ms both; }
 
 /* Interactive SVG Drawings & Marks */
-.home-title-name-mark { position: relative; display: inline-block; white-space: nowrap; cursor: pointer; }
-.home-title-name-mark svg { position: absolute; top: -15%; right: -13%; bottom: -20%; left: -13%; width: 126%; height: 135%; overflow: visible; fill: none; stroke: #e87345; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.home-title-name-mark { position: relative; display: inline-block; margin-left: 0.14em; margin-right: 0.04em; white-space: nowrap; cursor: pointer; }
+.home-title-name-mark svg { position: absolute; top: -16%; right: -10%; bottom: -16%; left: -10%; width: 120%; height: 132%; overflow: visible; fill: none; stroke: #e87345; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
 .home-title-name-mark svg path { stroke-dasharray: 360; stroke-dashoffset: 0; }
 html.motion-ready .home-intro.is-visible .home-title-name-mark svg path { animation: marker-circle 650ms var(--ease-out) 340ms both; }
 .home-title-name-mark:hover svg path { animation: marker-circle 650ms var(--ease-out) both; }
