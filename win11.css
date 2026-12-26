@@ -232,8 +232,12 @@ img { max-width: 100%; height: auto; display: block; }
 .win-body {
   flex: 1;
   overflow-y: auto;
-  padding: 22px 24px 24px;
+  padding: 18px 22px 18px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(17, 24, 39, 0.22) transparent;
 }
+.win-body::-webkit-scrollbar { width: 6px; }
+.win-body::-webkit-scrollbar-thumb { background: rgba(17, 24, 39, 0.22); border-radius: 99px; }
 
 /* Window content styling */
 .win-badge {
