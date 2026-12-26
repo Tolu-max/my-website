@@ -2672,8 +2672,8 @@ input[type="text"]:focus, input[type="email"]:focus, input[type="tel"]:focus, te
     transform: translateX(3px);
 }
 
-.home-title-role { position: relative; width: fit-content; max-width: 100%; padding-bottom: 9px; }
-.home-title-role::after { position: absolute; right: 0; bottom: 0; left: 0; height: 3px; background: #e87345; content: ''; transform: scaleX(0); transform-origin: left; }
+.home-title-role { position: relative; width: fit-content; max-width: 100%; padding-bottom: 2px; }
+.home-title-role::after { display: none; }
 html.motion-ready .home-intro.is-visible .home-title-name { animation: title-cut-in 500ms var(--ease-out) both; }
 html.motion-ready .home-intro.is-visible .home-title-role { animation: title-cut-in 500ms var(--ease-out) 90ms both; }
 html.motion-ready .home-intro.is-visible .home-title-role::after { animation: ink-line 380ms var(--ease-out) 420ms both; }
